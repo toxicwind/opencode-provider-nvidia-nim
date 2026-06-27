@@ -1,0 +1,87 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "description": "Recommended gentle-ai SDD phase assignments for NVIDIA NIM models",
+  "notes": "Based on testing: DeepSeek V4 Pro (~3.7s), GLM 5.1 (~2.8s), Nemotron 3 Ultra (~14.5s), Nemotron 3 Super (~3.6s), Mistral Large 3 675B (~1.5s)",
+  "assignments": {
+    "gentle-orchestrator": {
+      "model": "nvidia-nim/deepseek-ai/deepseek-v4-pro",
+      "variant": "max",
+      "phase": "Orchestration / Coordination"
+    },
+    "sdd-explore": {
+      "model": "nvidia-nim/deepseek-ai/deepseek-v4-pro",
+      "variant": "high",
+      "phase": "Codebase exploration"
+    },
+    "sdd-propose": {
+      "model": "nvidia-nim/nvidia/nemotron-3-super-120b-a12b",
+      "variant": "",
+      "phase": "Proposal creation"
+    },
+    "sdd-spec": {
+      "model": "nvidia-nim/deepseek-ai/deepseek-v4-pro",
+      "variant": "high",
+      "phase": "Spec writing"
+    },
+    "sdd-design": {
+      "model": "nvidia-nim/nvidia/nemotron-3-super-120b-a12b",
+      "variant": "high",
+      "phase": "Architecture / Design"
+    },
+    "sdd-tasks": {
+      "model": "nvidia-nim/deepseek-ai/deepseek-v4-pro",
+      "variant": "high",
+      "phase": "Task breakdown"
+    },
+    "sdd-apply": {
+      "model": "nvidia-nim/deepseek-ai/deepseek-v4-pro",
+      "variant": "",
+      "phase": "Code implementation"
+    },
+    "sdd-verify": {
+      "model": "nvidia-nim/mistralai/mistral-large-3-675b-instruct-2512",
+      "variant": "xhigh",
+      "phase": "Verification"
+    },
+    "sdd-archive": {
+      "model": "nvidia-nim/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+      "variant": "high",
+      "phase": "Archiving"
+    },
+    "jd-fix-agent": {
+      "model": "nvidia-nim/z-ai/glm-5.1",
+      "variant": "",
+      "phase": "Judgment day fixes"
+    },
+    "jd-judge-a": {
+      "model": "nvidia-nim/nvidia/nemotron-3-super-120b-a12b",
+      "variant": "medium",
+      "phase": "Judgment day review A"
+    },
+    "jd-judge-b": {
+      "model": "nvidia-nim/mistralai/mistral-large-3-675b-instruct-2512",
+      "variant": "xhigh",
+      "phase": "Judgment day review B"
+    },
+    "review-readability": {
+      "model": "nvidia-nim/nvidia/nemotron-3-super-120b-a12b",
+      "variant": "",
+      "phase": "Readability review"
+    },
+    "review-reliability": {
+      "model": "nvidia-nim/mistralai/mistral-large-3-675b-instruct-2512",
+      "variant": "",
+      "phase": "Reliability review"
+    },
+    "review-resilience": {
+      "model": "nvidia-nim/nvidia/nemotron-3-ultra-550b-a55b",
+      "variant": "",
+      "phase": "Resilience review"
+    },
+    "review-risk": {
+      "model": "nvidia-nim/nvidia/nemotron-3-ultra-550b-a55b",
+      "variant": "",
+      "phase": "Risk review"
+    }
+  }
+}

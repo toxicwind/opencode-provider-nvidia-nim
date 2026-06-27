@@ -1,0 +1,409 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "models": {
+    "deepseek-ai/deepseek-v4-pro": {
+      "name": "deepseek-ai/deepseek-v4-pro",
+      "family": "deepseek",
+      "limit": { "context": 131072, "output": 32768 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "deepseek-ai/deepseek-v4-flash": {
+      "name": "deepseek-ai/deepseek-v4-flash",
+      "family": "deepseek",
+      "limit": { "context": 131072, "output": 32768 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "deepseek-ai/deepseek-coder-6.7b-instruct": {
+      "name": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "family": "deepseek",
+      "limit": { "context": 32768, "output": 8192 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "z-ai/glm-5.1": {
+      "name": "z-ai/glm-5.1",
+      "family": "glm",
+      "limit": { "context": 131072, "output": 16384 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "01-ai/yi-large": {
+      "name": "01-ai/yi-large",
+      "family": "yi",
+      "limit": { "context": 32768, "output": 8192 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "moonshotai/kimi-k2.6": {
+      "name": "moonshotai/kimi-k2.6",
+      "family": "kimi",
+      "limit": { "context": 131072, "output": 16384 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "minimaxai/minimax-m3": {
+      "name": "minimaxai/minimax-m3",
+      "family": "minimax",
+      "limit": { "context": 131072, "output": 16384 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "qwen/qwen3.5-397b-a17b": {
+      "name": "qwen/qwen3.5-397b-a17b",
+      "family": "qwen",
+      "limit": { "context": 131072, "output": 32768 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "qwen/qwen3.5-122b-a10b": {
+      "name": "qwen/qwen3.5-122b-a10b",
+      "family": "qwen",
+      "limit": { "context": 131072, "output": 16384 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "qwen/qwen3-next-80b-a3b-instruct": {
+      "name": "qwen/qwen3-next-80b-a3b-instruct",
+      "family": "qwen",
+      "limit": { "context": 131072, "output": 16384 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "stepfun-ai/step-3.7-flash": {
+      "name": "stepfun-ai/step-3.7-flash",
+      "family": "step",
+      "limit": { "context": 131072, "output": 16384 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "stepfun-ai/step-3.5-flash": {
+      "name": "stepfun-ai/step-3.5-flash",
+      "family": "step",
+      "limit": { "context": 131072, "output": 16384 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "nvidia/nemotron-3-ultra-550b-a55b": {
+      "name": "nvidia/nemotron-3-ultra-550b-a55b",
+      "family": "nemotron",
+      "limit": { "context": 1048576, "output": 32768 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "nvidia/nemotron-3-super-120b-a12b": {
+      "name": "nvidia/nemotron-3-super-120b-a12b",
+      "family": "nemotron",
+      "limit": { "context": 1048576, "output": 32768 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+      "name": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+      "family": "nemotron",
+      "limit": { "context": 131072, "output": 16384 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "nvidia/nemotron-3-nano-30b-a3b": {
+      "name": "nvidia/nemotron-3-nano-30b-a3b",
+      "family": "nemotron",
+      "limit": { "context": 131072, "output": 16384 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "nvidia/llama-3.3-nemotron-super-49b-v1.5": {
+      "name": "nvidia/llama-3.3-nemotron-super-49b-v1.5",
+      "family": "nemotron",
+      "limit": { "context": 131072, "output": 16384 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "nvidia/llama-3.1-nemotron-70b-instruct": {
+      "name": "nvidia/llama-3.1-nemotron-70b-instruct",
+      "family": "nemotron",
+      "limit": { "context": 131072, "output": 16384 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "nvidia/llama-3.1-nemotron-51b-instruct": {
+      "name": "nvidia/llama-3.1-nemotron-51b-instruct",
+      "family": "nemotron",
+      "limit": { "context": 131072, "output": 16384 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "nvidia/nemotron-4-340b-instruct": {
+      "name": "nvidia/nemotron-4-340b-instruct",
+      "family": "nemotron",
+      "limit": { "context": 131072, "output": 16384 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "nvidia/nemotron-mini-4b-instruct": {
+      "name": "nvidia/nemotron-mini-4b-instruct",
+      "family": "nemotron",
+      "limit": { "context": 32768, "output": 8192 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "mistralai/mistral-large-3-675b-instruct-2512": {
+      "name": "mistralai/mistral-large-3-675b-instruct-2512",
+      "family": "mistral",
+      "limit": { "context": 131072, "output": 32768 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "mistralai/mistral-medium-3.5-128b": {
+      "name": "mistralai/mistral-medium-3.5-128b",
+      "family": "mistral",
+      "limit": { "context": 131072, "output": 16384 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "mistralai/mistral-large-2-instruct": {
+      "name": "mistralai/mistral-large-2-instruct",
+      "family": "mistral",
+      "limit": { "context": 131072, "output": 16384 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "mistralai/mistral-large": {
+      "name": "mistralai/mistral-large",
+      "family": "mistral",
+      "limit": { "context": 131072, "output": 16384 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "mistralai/mistral-small-4-119b-2603": {
+      "name": "mistralai/mistral-small-4-119b-2603",
+      "family": "mistral",
+      "limit": { "context": 131072, "output": 16384 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "mistralai/mistral-nemotron": {
+      "name": "mistralai/mistral-nemotron",
+      "family": "mistral",
+      "limit": { "context": 131072, "output": 16384 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "mistralai/codestral-22b-instruct-v0.1": {
+      "name": "mistralai/codestral-22b-instruct-v0.1",
+      "family": "mistral",
+      "limit": { "context": 32768, "output": 8192 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "mistralai/mixtral-8x22b-v0.1": {
+      "name": "mistralai/mixtral-8x22b-v0.1",
+      "family": "mistral",
+      "limit": { "context": 65536, "output": 8192 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "mistralai/mixtral-8x7b-instruct-v0.1": {
+      "name": "mistralai/mixtral-8x7b-instruct-v0.1",
+      "family": "mistral",
+      "limit": { "context": 32768, "output": 8192 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "mistralai/mistral-7b-instruct-v0.3": {
+      "name": "mistralai/mistral-7b-instruct-v0.3",
+      "family": "mistral",
+      "limit": { "context": 32768, "output": 8192 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "mistralai/ministral-14b-instruct-2512": {
+      "name": "mistralai/ministral-14b-instruct-2512",
+      "family": "mistral",
+      "limit": { "context": 131072, "output": 16384 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "nv-mistralai/mistral-nemo-12b-instruct": {
+      "name": "nv-mistralai/mistral-nemo-12b-instruct",
+      "family": "mistral",
+      "limit": { "context": 131072, "output": 16384 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "meta/llama-4-maverick-17b-128e-instruct": {
+      "name": "meta/llama-4-maverick-17b-128e-instruct",
+      "family": "llama",
+      "limit": { "context": 131072, "output": 16384 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "meta/llama-3.3-70b-instruct": {
+      "name": "meta/llama-3.3-70b-instruct",
+      "family": "llama",
+      "limit": { "context": 131072, "output": 16384 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "meta/llama-3.1-70b-instruct": {
+      "name": "meta/llama-3.1-70b-instruct",
+      "family": "llama",
+      "limit": { "context": 131072, "output": 16384 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "meta/llama-3.1-8b-instruct": {
+      "name": "meta/llama-3.1-8b-instruct",
+      "family": "llama",
+      "limit": { "context": 131072, "output": 8192 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "meta/llama-3.2-3b-instruct": {
+      "name": "meta/llama-3.2-3b-instruct",
+      "family": "llama",
+      "limit": { "context": 131072, "output": 8192 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "meta/llama-3.2-1b-instruct": {
+      "name": "meta/llama-3.2-1b-instruct",
+      "family": "llama",
+      "limit": { "context": 131072, "output": 8192 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "meta/llama-3.2-11b-vision-instruct": {
+      "name": "meta/llama-3.2-11b-vision-instruct",
+      "family": "llama",
+      "limit": { "context": 131072, "output": 8192 },
+      "cost": { "input": 0, "output": 0 },
+      "modalities": { "input": ["text", "image"], "output": ["text"] }
+    },
+    "meta/llama-3.2-90b-vision-instruct": {
+      "name": "meta/llama-3.2-90b-vision-instruct",
+      "family": "llama",
+      "limit": { "context": 131072, "output": 16384 },
+      "cost": { "input": 0, "output": 0 },
+      "modalities": { "input": ["text", "image"], "output": ["text"] }
+    },
+    "meta/codellama-70b": {
+      "name": "meta/codellama-70b",
+      "family": "llama",
+      "limit": { "context": 32768, "output": 8192 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "meta/llama2-70b": {
+      "name": "meta/llama2-70b",
+      "family": "llama",
+      "limit": { "context": 4096, "output": 4096 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "google/gemma-4-31b-it": {
+      "name": "google/gemma-4-31b-it",
+      "family": "gemma",
+      "limit": { "context": 32768, "output": 8192 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "google/gemma-4-26b-a4b-it": {
+      "name": "google/gemma-4-26b-a4b-it",
+      "family": "gemma",
+      "limit": { "context": 32768, "output": 8192 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "google/gemma-3-12b-it": {
+      "name": "google/gemma-3-12b-it",
+      "family": "gemma",
+      "limit": { "context": 32768, "output": 8192 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "google/gemma-3-4b-it": {
+      "name": "google/gemma-3-4b-it",
+      "family": "gemma",
+      "limit": { "context": 32768, "output": 8192 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "google/gemma-2b": {
+      "name": "google/gemma-2b",
+      "family": "gemma",
+      "limit": { "context": 8192, "output": 4096 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "google/gemma-2-2b-it": {
+      "name": "google/gemma-2-2b-it",
+      "family": "gemma",
+      "limit": { "context": 8192, "output": 4096 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "google/codegemma-7b": {
+      "name": "google/codegemma-7b",
+      "family": "gemma",
+      "limit": { "context": 8192, "output": 4096 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "google/codegemma-1.1-7b": {
+      "name": "google/codegemma-1.1-7b",
+      "family": "gemma",
+      "limit": { "context": 8192, "output": 4096 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "microsoft/phi-4-mini-instruct": {
+      "name": "microsoft/phi-4-mini-instruct",
+      "family": "phi",
+      "limit": { "context": 32768, "output": 8192 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "microsoft/phi-3.5-moe-instruct": {
+      "name": "microsoft/phi-3.5-moe-instruct",
+      "family": "phi",
+      "limit": { "context": 32768, "output": 8192 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "ibm/granite-34b-code-instruct": {
+      "name": "ibm/granite-34b-code-instruct",
+      "family": "granite",
+      "limit": { "context": 8192, "output": 4096 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "ibm/granite-8b-code-instruct": {
+      "name": "ibm/granite-8b-code-instruct",
+      "family": "granite",
+      "limit": { "context": 8192, "output": 4096 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "ibm/granite-3.0-8b-instruct": {
+      "name": "ibm/granite-3.0-8b-instruct",
+      "family": "granite",
+      "limit": { "context": 8192, "output": 4096 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "ibm/granite-3.0-3b-a800m-instruct": {
+      "name": "ibm/granite-3.0-3b-a800m-instruct",
+      "family": "granite",
+      "limit": { "context": 8192, "output": 4096 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "bigcode/starcoder2-15b": {
+      "name": "bigcode/starcoder2-15b",
+      "family": "starcoder",
+      "limit": { "context": 4096, "output": 4096 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "writer/palmyra-creative-122b": {
+      "name": "writer/palmyra-creative-122b",
+      "family": "palmyra",
+      "limit": { "context": 32768, "output": 8192 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "databricks/dbrx-instruct": {
+      "name": "databricks/dbrx-instruct",
+      "family": "dbrx",
+      "limit": { "context": 32768, "output": 8192 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "upstage/solar-10.7b-instruct": {
+      "name": "upstage/solar-10.7b-instruct",
+      "family": "solar",
+      "limit": { "context": 4096, "output": 4096 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "aisingapore/sea-lion-7b-instruct": {
+      "name": "aisingapore/sea-lion-7b-instruct",
+      "family": "sea-lion",
+      "limit": { "context": 4096, "output": 4096 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "stockmark/stockmark-2-100b-instruct": {
+      "name": "stockmark/stockmark-2-100b-instruct",
+      "family": "stockmark",
+      "limit": { "context": 4096, "output": 4096 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "nvidia/nv-embed-v1": {
+      "name": "nvidia/nv-embed-v1",
+      "family": "embedding",
+      "limit": { "context": 4096, "output": 4096 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "nvidia/nv-embedqa-e5-v5": {
+      "name": "nvidia/nv-embedqa-e5-v5",
+      "family": "embedding",
+      "limit": { "context": 4096, "output": 4096 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "baai/bge-m3": {
+      "name": "baai/bge-m3",
+      "family": "embedding",
+      "limit": { "context": 4096, "output": 4096 },
+      "cost": { "input": 0, "output": 0 }
+    },
+    "snowflake/arctic-embed-l": {
+      "name": "snowflake/arctic-embed-l",
+      "family": "embedding",
+      "limit": { "context": 4096, "output": 4096 },
+      "cost": { "input": 0, "output": 0 }
+    }
+  }
+}
