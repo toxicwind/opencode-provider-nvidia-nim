@@ -1,6 +1,6 @@
 {
   "name": "opencode-provider-nvidia-nim",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "NVIDIA NIM provider for OpenCode — 42+ free models via build.nvidia.com",
   "keywords": [
     "opencode",
@@ -11,16 +11,25 @@
     "ai",
     "llm"
   ],
-  "homepage": "https://github.com/lolpl/opencode-provider-nvidia-nim",
+  "homepage": "https://github.com/NezerkC/opencode-provider-nvidia-nim#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NezerkC/opencode-provider-nvidia-nim.git"
+  },
+  "bugs": {
+    "url": "https://github.com/NezerkC/opencode-provider-nvidia-nim/issues"
+  },
   "license": "MIT",
-  "author": "",
+  "author": "Víctor Muñoz <v.m.m.munoz5@gmail.com> (https://github.com/NezerkC)",
   "files": [
     "SKILL.md",
     "install.ps1",
     "install-gentle-ai.ps1",
     "install.sh",
+    "install-gentle-ai.sh",
     "provider/",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
   "scripts": {
     "install:provider": "powershell -File install.ps1",

@@ -1,5 +1,9 @@
 # opencode-provider-nvidia-nim
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![OpenCode Provider](https://img.shields.io/badge/OpenCode-Provider-blue.svg)](https://github.com/NezerkC/opencode-provider-nvidia-nim)
+[![Models](https://img.shields.io/badge/NVIDIA%20NIM-42%2B%20Models-76B900.svg?logo=nvidia)](https://build.nvidia.com)
+
 **NVIDIA NIM provider for OpenCode** — 42+ free models via [build.nvidia.com](https://build.nvidia.com).
 
 No credit card needed. OpenAI-compatible endpoint. ~40 RPM rate limit on the free tier.
@@ -30,14 +34,14 @@ npm install -g @ai-sdk/openai-compatible
 
 ```powershell
 # Windows
-git clone https://github.com/lolpl/opencode-provider-nvidia-nim.git
+git clone https://github.com/NezerkC/opencode-provider-nvidia-nim.git
 cd opencode-provider-nvidia-nim
 .\install.ps1 -ApiKey "nvapi-..."
 ```
 
 ```bash
 # macOS / Linux
-git clone https://github.com/lolpl/opencode-provider-nvidia-nim.git
+git clone https://github.com/NezerkC/opencode-provider-nvidia-nim.git
 cd opencode-provider-nvidia-nim
 export NVIDIA_NIM_API_KEY="nvapi-..."
 bash install.sh
